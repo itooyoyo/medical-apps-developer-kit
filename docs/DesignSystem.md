@@ -2,6 +2,17 @@
 
 Common UI and visual design rules for Dr. Ito medical applications.
 
+## Shared Implementation
+
+The reusable implementation lives in `src/medical-ui/`.
+
+- `tokens.js`: shared design tokens.
+- `styles.css`: shared CSS variables and component styles.
+- `components.js`: reusable React components.
+- `index.js`: public exports.
+
+See [Medical UI Component Guide](ComponentGuide.md) for usage examples and component rules.
+
 ## Premium Medical Dashboard
 
 Dr. Ito Medical Apps は、医療者が短時間で重症度・病態・次の行動を把握できる Premium Medical Dashboard として設計する。
@@ -12,6 +23,14 @@ Dr. Ito Medical Apps は、医療者が短時間で重症度・病態・次の�
 - 重要情報が沈まないよう、白・淡いグレー・アクセントカラーでコントラストを確保する。
 - Glassmorphismカードを使用し、情報ブロックを軽く分離する。
 - 装飾よりも視認性、階層、スキャンしやすさを優先する。
+
+## Color & Contrast
+
+- Dark Background では White Text を使用する。
+- Light Background では Dark Navy Text `#0F172A` を使用する。
+- 白文字は濃紺、黒、濃い青、濃い緑の背景に限定する。
+- 白、薄いグレー、水色、黄色、ピンク、淡い緑の背景では白文字を使用しない。
+- 視認性を装飾より優先し、WCAG AA以上を目標とする。
 
 ## Core Cards
 
@@ -45,4 +64,3 @@ Dr. Ito Medical Apps は、医療者が短時間で重症度・病態・次の�
 - 入力項目は診療思考の順番に並べる。
 - 任意入力と必須入力を明確に分ける。
 - 数値入力だけでなく、症候、Red Flag、臨床背景を入力しやすくする。
-

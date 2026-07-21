@@ -1,0 +1,31 @@
+{
+  "name": "@dr-ito/medical-apps-developer-kit",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Shared design tokens and reusable medical UI components for Dr. Ito Medical Apps.",
+  "main": "./dist/medical-ui/index.js",
+  "types": "./dist/medical-ui/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/medical-ui/index.d.ts",
+      "default": "./dist/medical-ui/index.js"
+    },
+    "./styles.css": "./dist/medical-ui/styles.css",
+    "./tokens": "./dist/medical-ui/tokens.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md"
+  ],
+  "scripts": {
+    "lint": "node scripts/lint-design-system.mjs",
+    "build": "node scripts/build-package.mjs",
+    "test": "node scripts/test-design-system.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
+
